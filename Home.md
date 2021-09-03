@@ -11,3 +11,5 @@ In principle, the above two statements are sufficient for to implement HARM. But
 * Riemann solvers, in particular, LLF fluxes.
 * Flux-interpolated CT
 * Fishbone-Moncrief torus: the most frequently used initial condition for modelling accretion flow in stationary, axisymmetric spacetimes.
+
+This wiki is by no means exhaustive and doesn't aspire to be. The pages on numerical techniques, in particular, are iharm-centric. The interested reader may find the following texts helpful: https://doi.org/10.1016/0021-9991(90)90233-Q, https://doi.org/10.1007/s10714-014-1839-3, https://doi.org/10.1023/A:1026256231021
