@@ -16,13 +16,13 @@ This wiki is by no means exhaustive and doesn't aspire to be. The pages on numer
 
 # A GRMHD primer
 
-When one mentions GRMHD, the system under consideration involves electrically conducting fluids moving at high speeds in the presence of strong gravity, ie. we are looking at a combination of Euler's equations, Maxwell's equations and Einstein's field equations. An added simplification is when the fluid is a perfect electrical conductor. This approximation is known as _ideal MHD_ and can be equivalently described by the absence of electric fields in the frame of the fluid. The set of conservative equations are, 
+When one mentions GRMHD, the system under consideration involves electrically conducting fluids moving at high speeds in the presence of strong gravity, ie. we are looking at a combination of Euler's equations, Maxwell's equations and Einstein's field equations. An added simplification is when the fluid is a perfect electrical conductor. This approximation is known as _ideal MHD_ and can be equivalently described by the absence of electric fields in the frame of the fluid. We list the set of governing equations for GRMHD along with analogous non-relativistic equations, 
 
-Conservation Law | Equation
-|:---:|:---:|
-Conservation of particle number | ![equation](https://latex.codecogs.com/png.image?%5Cdpi%7B150%7D%20%5Cnabla_%7B%5Cmu%7D%7Bn%20u%5E%7B%5Cmu%7D%7D%20=%200)
-Conservation of energy and momentum | ![equation](https://latex.codecogs.com/png.image?%5Cdpi%7B150%7D%20%5Cnabla_%7B%5Cmu%7D%7BT%5E%7B%5Cmu%7D_%7B~%5Cnu%7D%7D%20=%200)
-Maxwell's equation | ![equation](https://latex.codecogs.com/png.image?%5Cdpi%7B150%7D%20%5Cnabla_%7B%5Cmu%7D%7BF%5E%7B*%5Cmu%5Cnu%7D%7D%20=%200)
+Conservation Law | Equation | Non-relativistic equivalent law | Equation
+|:---:|:---:|:---:|:---:|
+Conservation of particle number | ![equation](https://latex.codecogs.com/png.image?%5Cdpi%7B150%7D%20%5Cnabla_%7B%5Cmu%7D%7Bn%20u%5E%7B%5Cmu%7D%7D%20=%200) | Conservation of mass | ![equation](https://latex.codecogs.com/png.image?%5Cdpi%7B150%7D%20%5Cfrac%7B%5Cpartial%5Crho%7D%7B%5Cpartial%20t%7D%20&plus;%20%5Cvec%7B%5Cnabla%7D%5Ccdot(%5Crho%5Cvec%7Bv%7D)%20=%200)
+Conservation of energy and momentum | ![equation](https://latex.codecogs.com/png.image?%5Cdpi%7B150%7D%20%5Cnabla_%7B%5Cmu%7D%7BT%5E%7B%5Cmu%7D_%7B~%5Cnu%7D%7D%20=%200) | Conservation of momentum <br> Conservation of energy | ![equation](https://latex.codecogs.com/svg.image?%5Cfrac%7B%5Cpartial%5Cvec%7Bv%7D%7D%7B%5Cpartial%20t%7D%20&plus;%20%5Cvec%7Bv%7D%5Ccdot%5Cvec%7B%5Cnabla%7D(%5Cvec%7Bv%7D)%5C%20=%20-%5Cfrac%7B%5Cvec%7B%5Cnabla%7DP%7D%7B%5Crho%7D%20-%20%5Cvec%7B%5Cnabla%7D%5Cphi) <br> ![equation](https://latex.codecogs.com/svg.image?%5Cfrac%7B%5Cpartial%7D%7B%5Cpartial%20t%7D%5CBig(%5Cfrac%7B%5Crho%20v%5E2%7D%7B2%7D&plus;u%5CBig)%20&plus;%20%5Cvec%7B%5Cnabla%7D%5Ccdot%5CBig%5B%5CBig(%5Cfrac%7B%5Crho%20v%5E2%7D%7B2%7D&plus;u&plus;p%5CBig)%5Cvec%7Bv%7D%5CBig%5D%20=%20-%5Crho%5Cvec%7B%5Cnabla%7D%5Cphi%5Ccdot%5Cvec%7Bv%7D)
+Maxwell's equation | ![equation](https://latex.codecogs.com/png.image?%5Cdpi%7B150%7D%20%5Cnabla_%7B%5Cmu%7D%7BF%5E%7B*%5Cmu%5Cnu%7D%7D%20=%200) | Maxwell's equations (2) | ![equation](https://latex.codecogs.com/svg.image?%5Cvec%7B%5Cnabla%7D%5Ccdot%5Cvec%7BB%7D%20=%200) <br> ![equation](https://latex.codecogs.com/svg.image?%5Cfrac%7B%5Cpartial%5Cvec%7BB%7D%7D%7B%5Cpartial%20t%7D%20=%20-(%5Cvec%7B%5Cnabla%7D%5Ctimes%5Cvec%7BE%7D))
 
 where n is the particle number density, u<sup>μ</sup> is the four-velocity of the fluid, T<sup>μ</sup><sub>ν</sub> is the MHD stress-energy tensor for a perfect fluid (inviscid, no shear stresses and zero heat conductivity) and contains information on the fluid's momentum and energy, F<sup>*μν</sup> is Maxwell's tensor whose components are the electric and magnetic field components. The MHD stress-energy tensor for a perfect fluid takes the form,
 
