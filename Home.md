@@ -14,6 +14,8 @@ In principle, the above two statements are sufficient for to implement HARM. But
 
 This wiki is by no means exhaustive and doesn't aspire to be. The pages on numerical techniques, in particular, are iharm-centric. The interested reader may find the following texts helpful: https://doi.org/10.1016/0021-9991(90)90233-Q, https://doi.org/10.1007/s10714-014-1839-3, https://doi.org/10.1023/A:1026256231021
 
+# A GRMHD primer
+
 When one mentions GRMHD, the system under consideration involves electrically conducting fluids moving at high speeds in the presence of strong gravity, ie. we are looking at a combination of Euler's equations, Maxwell's equations and Einstein's field equations. An added simplification is when the fluid is a perfect electrical conductor. This approximation is known as _ideal MHD_ and can be equivalently described by the absence of electric fields in the frame of the fluid. The set of conservative equations are, 
 
 Conservation Law | Equation
