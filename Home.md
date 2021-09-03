@@ -27,3 +27,7 @@ Maxwell's equation | ![equation](https://latex.codecogs.com/png.image?%5Cdpi%7B1
 where n is the particle number density, u<sup>μ</sup> is the four-velocity of the fluid, T<sup>μ</sup><sub>ν</sub> is the MHD stress-energy tensor for a perfect fluid (inviscid, no shear stresses and zero heat conductivity) and contains information on the fluid's momentum and energy, F<sup>*μν</sup> is Maxwell's tensor whose components are the electric and magnetic field components. The MHD stress-energy tensor for a perfect fluid takes the form,
 
 ![equation](https://latex.codecogs.com/png.image?%5Cdpi%7B150%7D%20T%5E%7B%5Cmu%5Cnu%7D%20=%20(%5Crho%20&plus;%20u%20&plus;%20p%20&plus;b%5E2)u%5E%7B%5Cmu%7Du%5E%7B%5Cnu%7D%20&plus;%20(p%20&plus;%20%5Cfrac%7Bb%5E2%7D%7B2%7D)g%5E%7B%5Cmu%5Cnu%7D-b%5E%7B%5Cmu%7Db%5E%7B%5Cnu%7D)
+
+# iharm control flow
+
+One can find the control flow in `iharm` [here](files/iharm_control_flow.pdf).
