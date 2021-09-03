@@ -1,5 +1,3 @@
-# A GRMHD primer
-
 When one mentions GRMHD, the system under consideration involves electrically conducting fluids moving at high speeds in the presence of strong gravity, ie. we are looking at a combination of Euler's equations, Maxwell's equations and Einstein's field equations. An added simplification is when the fluid is a perfect electrical conductor. This approximation is known as _ideal MHD_ and can be equivalently described by the absence of electric fields in the frame of the fluid. The set of conservative equations are, 
 
 Conservation Law | Equation
