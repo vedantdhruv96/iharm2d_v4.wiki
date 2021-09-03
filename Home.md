@@ -28,6 +28,20 @@ where n is the particle number density, u<sup>μ</sup> is the four-velocity of t
 
 ![equation](https://latex.codecogs.com/png.image?%5Cdpi%7B150%7D%20T%5E%7B%5Cmu%5Cnu%7D%20=%20(%5Crho%20&plus;%20u%20&plus;%20p%20&plus;b%5E2)u%5E%7B%5Cmu%7Du%5E%7B%5Cnu%7D%20&plus;%20(p%20&plus;%20%5Cfrac%7Bb%5E2%7D%7B2%7D)g%5E%7B%5Cmu%5Cnu%7D-b%5E%7B%5Cmu%7Db%5E%7B%5Cnu%7D)
 
+# Spacetime and geometry
+
 # iharm control flow
 
 One can find the control flow in `iharm` [here](https://github.com/vedantdhruv96/iharm2d_v4/blob/main/files/iharm_control_flow.pdf).
+
+# Formulation of hyperbolic PDEs and Godunov's scheme
+
+# Reconstruction techniques
+
+# Riemann solver: computing fluxes
+
+# Divergence cleaning
+
+# Inverting from U to P
+
+# Fishbone-Moncrief torus
