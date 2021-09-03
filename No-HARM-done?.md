@@ -1,5 +1,3 @@
-# No HARM done?
-
 HARM (High-Accuracy Relativistic Hydrodynamics) is a second-order, Godunov-type, shock-capturing scheme that evolves the governing equations of GRMHD (General Relativistic MagnetoHydroDynamics) on a stationary spacetime. Variables are zone-centered, fluxes are computed at zone faces using the LLF (local Lax-Friedrichs) fluxes and magnetic fields are kept divergence-free (to machine precision) using a flux-interpolated constrained transport (CT) scheme as outlined in [Toth 2000](https://doi.org/10.1006/jcph.2000.6519). 
 
 In principle, the above two statements are sufficient for to implement HARM. But if this is one's first encounter with GRMHD, it can prove to be daunting. This wiki hopes to provide a gentler introduction to HARM, and GRMHD in general. This includes:
