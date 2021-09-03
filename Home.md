@@ -30,4 +30,4 @@ where n is the particle number density, u<sup>μ</sup> is the four-velocity of t
 
 # iharm control flow
 
-One can find the control flow in `iharm` [here](files/iharm_control_flow.pdf).
+One can find the control flow in `iharm` [here](https://github.com/vedantdhruv96/iharm2d_v4/blob/main/files/iharm_control_flow.pdf).
