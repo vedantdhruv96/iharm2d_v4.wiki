@@ -33,7 +33,9 @@ where n is the particle number density, u<sup>μ</sup> is the four-velocity of t
 where ρ is the fluid density in its rest frame (also called 'fluid frame'), u is the fluid internal energy, p is fluid/gas pressure, b<sup>µ</sup> is the magnetic induction four vector defined as ![equation](https://latex.codecogs.com/svg.image?b%5E%7B%5Cmu%7D%5Cequiv%5Cfrac%7B1%7D%7B2%7D%5Cepsilon%5E%7B%5Cmu%5Cnu%5Calpha%5Cbeta%7Du_%7B%5Cnu%7DF_%7B%5Calpha%5Cbeta%7D) where ϵ is the Levi-Civita tensor, and ![equation](https://latex.codecogs.com/svg.image?b%5E2%20=%20b%5E%7B%5Cmu%7Db_%7B%5Cmu%7D). b<sup>µ</sup> is defined as  Physically, the spatial part of b<sup>µ</sup> corresponds to the magnetic field in the fluid frame.
 
 There are two additional Maxwell's equations: 
+
 (i) divergence-free nature of the magnetic fields, ![equation](https://latex.codecogs.com/svg.image?%5Cvec%7B%5Cnabla%7D%5Ccdot%5Cvec%7BB%7D=0) . This is a constraint equation and numerical schemes do not naturally enforce it. Hence, an additional component of GRMHD codes or MHD codes for that matter, is divergence cleaning. More about this [here]().
+
 (ii) the computation of four-current, ![equation](https://latex.codecogs.com/svg.image?j%5E%7B%5Cmu%7D=%5Cnabla_%7B%5Cnu%7DF%5E%7B%5Cmu%5Cnu%7D). `iharm` uses a central difference scheme to compute the derivatives of the electromagnetic field tensor. It calculates the state of the primitives at half timestep to obtain the time derivatives. For this reason, it is not possible to compute j<sup>µ</sup> solely from the primitives in a dump file and `iharm` outputs j<sup>µ</sup> (`jcon`). [current.c](https://github.com/vedantdhruv96/iharm2d_v4/blob/main/core/current.c) handles this.
 
 # Spacetime and geometry
