@@ -38,6 +38,8 @@ Some comments about Maxwell's equations:
 
 (ii) The remaining two Maxwell's equations allow computation of the four-current, ![equation](https://latex.codecogs.com/svg.image?j%5E%7B%5Cmu%7D=%5Cnabla_%7B%5Cnu%7DF%5E%7B%5Cmu%5Cnu%7D). `iharm` uses a central difference scheme to compute the derivatives of the electromagnetic field tensor. It calculates the state of the primitives at half timestep to obtain the time derivatives. For this reason, it is not possible to compute j<sup>µ</sup> solely from the primitives stored in the dump file and `iharm` outputs j<sup>µ</sup> (`jcon`). [current.c](https://github.com/vedantdhruv96/iharm2d_v4/blob/main/core/current.c) handles this.
 
+To complete the set of equations above, one needs an additional equation that relates the state variables. This is known as the equation of state and `iharm` uses an ideal gas equation of state, ![equation](https://latex.codecogs.com/svg.image?p%20=%20(%5Cgamma-1)u)
+
 # Spacetime and geometry
 
 # iharm control flow
