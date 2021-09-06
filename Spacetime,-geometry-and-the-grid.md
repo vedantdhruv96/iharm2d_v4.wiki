@@ -7,3 +7,6 @@ The most natural background to simulate accretion flows around rotating black ho
 where ![equation](https://latex.codecogs.com/svg.image?%5CSigma=r%5E2&plus;a%5E2cos%5E2%5Ctheta), ![equation](https://latex.codecogs.com/svg.image?%5CDelta=r%5E2-2Mr&plus;a%5E2) and ![equation](https://latex.codecogs.com/svg.image?A=(r%5E2&plus;a%5E2)%5E2-a%5E2%5CDelta%20sin%5E2%5Ctheta). The GRMHD equations are invariant under the mass of the black hole and one often ignores 'M' when discretizing the governing equations. 'a' is the spin of the black hole and can take values, ![equation](https://latex.codecogs.com/svg.image?-1%5Cleq%20a%5Cleq%201).
 
 The Kerr spacetime as expressed in BL coordinates is singular at ∆=0, ie. at r=r<sub>EH</sub> where r<sub>EH</sub> is the event horizon. The Kerr-Schild (KS) coordinates however, are regular at the event horizon and `iharm` discretizes the equation of GRMHD in the KS coordinates, or rather a modified form of KS for computational efficiency. To avoid redundancy, I will not state the details here but redirect the user to [this page](https://github.com/AFD-Illinois/docs/wiki/Coordinates).
+
+# 3+1 decomposition of spacetime
+
