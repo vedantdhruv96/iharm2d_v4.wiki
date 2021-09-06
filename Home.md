@@ -36,7 +36,7 @@ There are two additional Maxwell's equations:
 
 (i) divergence-free nature of the magnetic fields, ![equation](https://latex.codecogs.com/svg.image?%5Cvec%7B%5Cnabla%7D%5Ccdot%5Cvec%7BB%7D=0) . This is a constraint equation and numerical schemes do not naturally enforce it. Hence, an additional component of GRMHD codes or MHD codes for that matter, is divergence cleaning. More about this [here]().
 
-(ii) the computation of four-current, ![equation](https://latex.codecogs.com/svg.image?j%5E%7B%5Cmu%7D=%5Cnabla_%7B%5Cnu%7DF%5E%7B%5Cmu%5Cnu%7D). `iharm` uses a central difference scheme to compute the derivatives of the electromagnetic field tensor. It calculates the state of the primitives at half timestep to obtain the time derivatives. For this reason, it is not possible to compute j<sup>µ</sup> solely from the primitives in a dump file and `iharm` outputs j<sup>µ</sup> (`jcon`). [current.c](https://github.com/vedantdhruv96/iharm2d_v4/blob/main/core/current.c) handles this.
+(ii) computation of four-current, ![equation](https://latex.codecogs.com/svg.image?j%5E%7B%5Cmu%7D=%5Cnabla_%7B%5Cnu%7DF%5E%7B%5Cmu%5Cnu%7D). `iharm` uses a central difference scheme to compute the derivatives of the electromagnetic field tensor. It calculates the state of the primitives at half timestep to obtain the time derivatives. For this reason, it is not possible to compute j<sup>µ</sup> solely from the primitives stored in the dump file and `iharm` outputs j<sup>µ</sup> (`jcon`). [current.c](https://github.com/vedantdhruv96/iharm2d_v4/blob/main/core/current.c) handles this.
 
 # Spacetime and geometry
 
