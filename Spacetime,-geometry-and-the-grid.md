@@ -1,6 +1,6 @@
 # Kerr Spacetime
 
-The most natural background to simulate accretion flows around rotating black holes is the Kerr spacetime. The line element for Kerr metric in the standard Boyer-Lindquist (BL) coordinates (t,r,θ,φ) is,
+The most natural background to simulate accretion flows around rotating black holes is the Kerr spacetime. The Kerr metric is the vacuum solution to Einstein's field equations around an uncharged, axially-symmetric black hole. The line element for the Kerr metric in the standard Boyer-Lindquist (BL) coordinates (t,r,θ,φ) is,
 
 ![equation](https://latex.codecogs.com/svg.image?ds%5E2%20=%20-%5CBig(1-%5Cfrac%7B2M%7D%7B%5CSigma%7D%5CBig)dt%5E2-%5Cfrac%7B4Marsin%5E2%5Ctheta%7D%7B%5CSigma%7Ddtd%5Cphi%20&plus;%20%5Cfrac%7B%5CSigma%7D%7B%5CDelta%5E2%7Ddr%5E2&plus;%5Crho%5E2d%5Ctheta%5E2&plus;%5Cfrac%7BA%7D%7B%5CSigma%7Dsin%5E2%5Ctheta%20d%5Cphi%5E2)
 
