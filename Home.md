@@ -28,7 +28,7 @@ Maxwell's equation | ![equation](https://latex.codecogs.com/svg.image?%5Cnabla_%
 
 where n is the particle number density, u<sup>μ</sup> is the four-velocity of the fluid, T<sup>μ</sup><sub>ν</sub> is the MHD stress-energy tensor for a perfect fluid (inviscid, no shear stresses and zero heat conductivity) and contains information on the fluid's momentum and energy, F<sup>*μν</sup> is Maxwell's tensor whose components are the electric and magnetic field components (E and B respectively). The MHD stress-energy tensor for a perfect fluid takes the form,
 
-![equation](https://latex.codecogs.com/png.image?%5Cdpi%7B150%7D%20T%5E%7B%5Cmu%5Cnu%7D%20=%20(%5Crho%20&plus;%20u%20&plus;%20p%20&plus;b%5E2)u%5E%7B%5Cmu%7Du%5E%7B%5Cnu%7D%20&plus;%20(p%20&plus;%20%5Cfrac%7Bb%5E2%7D%7B2%7D)g%5E%7B%5Cmu%5Cnu%7D-b%5E%7B%5Cmu%7Db%5E%7B%5Cnu%7D)
+![equation](https://latex.codecogs.com/svg.image?T%5E%7B%5Cmu%5Cnu%7D%20=%20(%5Crho%20&plus;%20u%20&plus;%20p%20&plus;%20b%5E2)u%5E%7B%5Cmu%7Du%5E%7B%5Cnu%7D%20&plus;%20(p%20&plus;%20b%5E2/2)g%5E%7B%5Cmu%5Cnu%7D%20-%20b%5E%7B%5Cmu%7Db%5E%7B%5Cnu%7D)
 
 where ρ is the fluid density in its rest frame (also called 'fluid frame'), u is the fluid internal energy, p is fluid/gas pressure, b<sup>µ</sup> is the magnetic induction four vector defined as ![equation](https://latex.codecogs.com/svg.image?b%5E%7B%5Cmu%7D%5Cequiv%5Cfrac%7B1%7D%7B2%7D%5Cepsilon%5E%7B%5Cmu%5Cnu%5Calpha%5Cbeta%7Du_%7B%5Cnu%7DF_%7B%5Calpha%5Cbeta%7D) where ϵ is the Levi-Civita tensor, and ![equation](https://latex.codecogs.com/svg.image?b%5E2%20=%20b%5E%7B%5Cmu%7Db_%7B%5Cmu%7D). b<sup>µ</sup> is defined as  Physically, the spatial part of b<sup>µ</sup> corresponds to the magnetic field in the fluid frame.
 
