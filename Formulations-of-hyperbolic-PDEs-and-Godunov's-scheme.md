@@ -10,3 +10,8 @@ Hyperbolicity is important because this ensures the problem is _well-posed_. Thi
 
 ## Eigenstructure of the equations and what that tells us
 
+As noted above, the equations of GRMHD above are diagonalizable and can be written in a form,
+
+![equation](https://latex.codecogs.com/svg.image?%5Cboldsymbol%7BA%7D%5Cboldsymbol%7BL%7D_i%20=%20a_i%5Cboldsymbol%7BL%7D_i),
+
+where **L**<sub>i</sub> are the corresponding eigenvectors. One can then diagonalize **A**, ![equation](https://latex.codecogs.com/svg.image?%5Cboldsymbol%7B%5CLambda%7D%20=%20%5Cboldsymbol%7BL%7D%5E%7B-1%7D%5Cboldsymbol%7BA%7D%5Cboldsymbol%7BL%7D) where **L** is the matrix of eigenvectors.
