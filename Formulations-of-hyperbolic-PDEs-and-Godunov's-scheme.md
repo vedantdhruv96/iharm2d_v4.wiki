@@ -41,3 +41,9 @@ This reveals the list of conserved variables in our system of equations which we
 ## Godunov's scheme
 
 Godunov's scheme is a finite volume method for conservative equations where the fluxes are computed at zone faces by solving a local _Riemann problem_ at the zone interface. A 'Riemann problem' consists of a set of hyperbolic PDEs expressed in a conservative form with some initial value data that is piecewise constant and has a single discontinuity at the spatial location that is of interest to us. Let us break down all the new terms introduced in this paragraph and physically/numerically understand what they mean and how they all fit together.
+
+The finite volume method discretizes the conserved variables such that the grid/cell volume-averaged value is stored at the grid center,
+
+![equation](https://latex.codecogs.com/svg.image?%5Cboldsymbol%7BU%7D_i%5En%20=%20%5Cfrac%7B1%7D%7B%5CDelta%20x%7D%5Cint_%7Bx_%7Bi-1/2%7D%7D%5E%7Bx_%7B1&plus;1/2%7D%7D%5Cboldsymbol%7BU%7D(x,t)dx),
+
+where for simplicity we have considered a 1D problem (along x) with grid points indexed by _i_. _n_ denotes the time step. ∆x=x<sub>i+1/2</sub>-x<sub>i-1/2</sub>
