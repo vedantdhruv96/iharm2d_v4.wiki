@@ -4,11 +4,11 @@ HARM (High-Accuracy Relativistic Hydrodynamics) is a second-order, Godunov-type,
 
 In principle, the above two statements are sufficient to implement HARM. But if this is one's first encounter with GRMHD, it can prove to be daunting. This wiki hopes to provide a gentle introduction to HARM, and GRMHD in general. This includes:
 
-* A primer on the governing equations of GRMHD and the variables that are of interest
-* The spacetime background and the geometry of the problem (Kerr in the case of accretion flows around rotating black holes)
-* The quasi-linear formulation of hyperbolic PDEs (as it is in our case) and Godunov's scheme
-* Reconstruction of zone-centered variables: Why and how?
-* Riemann solvers, in particular, LLF fluxes.
+* A primer on the governing equations of GRMHD and the variables that are of interest.
+* The spacetime background and the geometry of the problem (Kerr in the case of accretion flows around rotating black holes).
+* The quasi-linear and conservative formulation of hyperbolic PDEs, and Godunov's scheme.
+* Primitives and conserved variables and how to go from one to another.
+* The Riemann problem: reconstruction and computing fluxes.
 * Flux-interpolated CT
 * Fishbone-Moncrief torus: the most frequently used initial condition for modelling accretion flow in stationary, axisymmetric spacetimes.
 
@@ -22,13 +22,10 @@ One can find the control flow in `iharm` [here](https://github.com/vedantdhruv96
 
 NOTE: The flow chart does not explicitly state all function calls and mention all source files that are called due to limited square footage but the hope is that the flow chart gives a birds-eye view of various steps in `iharm` and proves to be helpful to developers who wish to go in and make changes to the code in their local repo. 
 
+## Primitives and conserved variables: Conversion and inversion
 
-## Reconstruction techniques
-
-## Riemann solver: computing fluxes
+## Riemann solver: Reconstruction and computing fluxes
 
 ## Divergence cleaning
-
-## Inverting from U to P
 
 ## Fishbone-Moncrief torus
