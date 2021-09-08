@@ -1,4 +1,4 @@
-# No HARM done?
+## No HARM done?
 
 HARM (High-Accuracy Relativistic Hydrodynamics) is a second-order, Godunov-type, shock-capturing scheme that evolves the governing equations of GRMHD (General Relativistic MagnetoHydroDynamics) on a stationary spacetime. Variables are zone-centered, fluxes are computed at zone faces using the LLF (local Lax-Friedrichs) fluxes and magnetic fields are kept divergence-free (to machine precision) using a flux-interpolated constrained transport (CT) scheme as outlined in [Toth 2000](https://doi.org/10.1006/jcph.2000.6519). 
 
@@ -16,19 +16,19 @@ This wiki is by no means exhaustive and doesn't aspire to be. The pages on numer
 
 The documentation here and that found at the [AFD-Illinois/docs](https://github.com/AFD-Illinois/docs/wiki) should give the user a comprehensible view of the HARM algorithm, the coordinate systems available in `iharm` and the output. 
 
-# iharm control flow
+## iharm control flow
 
 One can find the control flow in `iharm` [here](https://github.com/vedantdhruv96/iharm2d_v4/blob/main/files/iharm_control_flow.pdf). If a vertex/node has more than one outgoing edge, the chronologically correct order is Red, Green, Blue and Black.
 
 NOTE: The flow chart does not explicitly state all function calls and mention all source files that are called due to limited square footage but the hope is that the flow chart gives a birds-eye view of various steps in `iharm` and proves to be helpful to developers who wish to go in and make changes to the code in their local repo. 
 
 
-# Reconstruction techniques
+## Reconstruction techniques
 
-# Riemann solver: computing fluxes
+## Riemann solver: computing fluxes
 
-# Divergence cleaning
+## Divergence cleaning
 
-# Inverting from U to P
+## Inverting from U to P
 
-# Fishbone-Moncrief torus
+## Fishbone-Moncrief torus
