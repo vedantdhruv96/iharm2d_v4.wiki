@@ -1,4 +1,4 @@
-# Kerr Spacetime
+## Kerr Spacetime
 
 The most natural background to simulate accretion flows around rotating black holes is the Kerr spacetime. The Kerr metric is the vacuum solution to Einstein's field equations around an uncharged, axially-symmetric black hole. The line element for the Kerr metric in the standard Boyer-Lindquist (BL) coordinates (t,r,θ,φ) is,
 
@@ -8,7 +8,7 @@ where ![equation](https://latex.codecogs.com/svg.image?%5CSigma=r%5E2&plus;a%5E2
 
 The Kerr spacetime as expressed in BL coordinates is singular at ∆=0, ie. at r=r<sub>EH</sub> where r<sub>EH</sub> is the event horizon. The Kerr-Schild (KS) coordinates however, are regular at the event horizon and `iharm` discretizes the equation of GRMHD in the KS coordinates, or rather a modified form of KS for computational efficiency. To avoid redundancy, we will not state the details here but redirect the user to [this page](https://github.com/AFD-Illinois/docs/wiki/Coordinates).
 
-# 3+1 decomposition of spacetime
+## 3+1 decomposition of spacetime
 
 In relativistic hydrodynamics one usually has to solve Einstein's field equations, ![equation](https://latex.codecogs.com/svg.image?R_%7B%5Cmu%5Cnu%7D-%5Cfrac%7B1%7D%7B2%7Dg_%7B%5Cmu%5Cnu%7DR%20=%208%5Cpi%20T_%7B%5Cmu%5Cnu%7D), where the LHS describes the spacetime geometry and the RHS describes the matter/energy distribution, and the evolution equations of T<sub>µν</sub>. In systems of interest to us, the backreaction of the accreting matter on the geometry of the spacetime can be neglected. We do not solve Einstein's field equations and consider Kerr geometry at each timestep. 
 
@@ -20,7 +20,7 @@ Note that n<sup>µ</sup> does not point along the direction of increasing time a
 
 n<sup>µ</sup> is chosen to match the four velocity of an Eulerian/normal observer with respect to (w.r.t.) which most primitives are reported. The Lorentz factor γ w.r.t. the normal observer is ![equation](https://latex.codecogs.com/svg.image?%5Cgamma%20=%20-u%5E%7B%5Cmu%7Dn_%7B%5Cmu%7D%20=%20%5Calpha%20u%5E%7Bt%7D) where u<sup>µ</sup> is the four velocity of the fluid w.r.t. the normal observer. The three velocities of the fluid are obtained by projecting u<sup>µ</sup> on to the hypersurfaces. This yields ![equation](https://latex.codecogs.com/svg.image?v%5E%7Bi%7D%20=%20%5Cfrac%7Bu%5Ei%7D%7B%5Cgamma%7D&plus;%5Cfrac%7B%5Cbeta%5Ei%7D%7B%5Calpha%7D). More about this in [the next section]().
 
-# The grid (a digital frontier)
+## The grid (a digital frontier)
 
 `iharm` initializes a `GridGeom` struct `*G` that contains all the necessary information about the geometry of the spacetime. The `GridGeom` struct stores the covariant (`G->gcov[loc][j][i]`) and contravariant (`G->gcon[loc][j][i]`) form of the metric, the square root of the determinant of the metric (`G->gdet[loc][j][i]`) and the lapse (`G->lapse[loc][j][i]`) at 4 or 5 locations (`FACE1`,`FACE2`,`CORN`,`CENT` and `FACE3`) depending on if you're running a 2D or 3D code. [coord.c](https://github.com/vedantdhruv96/iharm2d_v4/blob/main/core/coord.c) maps these location flags to the location in the grid zone in the figure at the head of the file. `set_grid` in [coord.c](https://github.com/vedantdhruv96/iharm2d_v4/blob/7dcd560b7919b4445361e5e99aacdda88a3258df/core/coord.c#L248) sets the grid based on the parameters provided in `param.dat`. Note that the data members of `*G` are spatially indexed along `(r,θ)` only since the Kerr metric is axisymmetric.
 
