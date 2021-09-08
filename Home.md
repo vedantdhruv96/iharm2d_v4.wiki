@@ -26,6 +26,8 @@ NOTE: The flow chart does not explicitly state all function calls and mention al
 
 ## Riemann solver: Reconstruction and computing fluxes
 
+## Boundary conditions
+
 ## Divergence cleaning
 
 ## Fishbone-Moncrief torus
