@@ -46,4 +46,8 @@ The finite volume method discretizes the conserved variables such that the grid/
 
 ![equation](https://latex.codecogs.com/svg.image?%5Cboldsymbol%7BU%7D_i%5En%20=%20%5Cfrac%7B1%7D%7B%5CDelta%20x%7D%5Cint_%7Bx_%7Bi-1/2%7D%7D%5E%7Bx_%7B1&plus;1/2%7D%7D%5Cboldsymbol%7BU%7D(x,t)dx),
 
-where for simplicity we have considered a 1D problem (along x) with grid points indexed by _i_. _n_ denotes the time step. ∆x=x<sub>i+1/2</sub>-x<sub>i-1/2</sub>
+where for simplicity we have considered a 1D problem (along x) with grid points indexed by _i_. _n_ denotes the time step and ∆x = x<sub>i+1/2</sub> - x<sub>i-1/2</sub>. The equation at the top of this section can then be expressed as,
+
+![equation](https://latex.codecogs.com/svg.image?%5Cboldsymbol%7BU%7D_i%5E%7Bn&plus;1%7D%20=%20%5Cboldsymbol%7BU%7D_i%5E%7Bn%7D%20-%20%5Cfrac%7B%5CDelta%20t%7D%7B%5CDelta%20x%7D(%5Cboldsymbol%7BF%7D_%7Bi&plus;1/2%7D-%5Cboldsymbol%7BF%7D_%7Bi-1/2%7D))
+
+where ![equation](https://latex.codecogs.com/svg.image?%5Cboldsymbol%7BF%7D_%7Bi%5Cpm1/2%7D%20=%20%5Cfrac%7B1%7D%7B%5CDelta%20t%7D%5Cint_%7Bt%5En%7D%5E%7Bt%5E%7Bn&plus;1%7D%7D%5Cboldsymbol%7BF%7D(%5Cboldsymbol%7BU%7D(x_%7Bi%5Cpm1/2%7D,t))dt) 
