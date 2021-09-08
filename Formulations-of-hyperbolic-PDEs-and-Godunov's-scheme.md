@@ -36,7 +36,7 @@ where **F** is known as the _flux_ vector and **S** is the _source_ vector. In s
 
 ![equation](https://latex.codecogs.com/svg.image?%5Cpartial_t(%5Csqrt%7B-g%7DB%5Ei)%20&plus;%20%5Cpartial_j%5B%5Csqrt%7B-g%7D(b%5Eju%5Ei-b%5Eiu%5Ej)%5D%20=%200)
 
-This reveals the list of conserved variables in our system of equations which we discuss [here](). 
+This reveals the list of conserved variables in our system of equations which we discuss [here]() along with what's known as _primitive variables_. 
 
 ## Godunov's scheme
 
