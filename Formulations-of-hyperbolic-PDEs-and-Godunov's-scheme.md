@@ -28,4 +28,8 @@ By expressing the matrix **A**(**U**) as a gradient of a function **F**(**U**) w
 
 ![equation](https://latex.codecogs.com/svg.image?%5Cpartial_t%5Cboldsymbol%7BU%7D&plus;%5Cboldsymbol%7B%5Cnabla%7D%5Cboldsymbol%7BF%7D(%5Cboldsymbol%7BU%7D)%20=%20%5Cboldsymbol%7BS%7D(%5Cboldsymbol%7BU%7D)),
 
-where **F** is known as the _flux_ vector and **S** is the _source_ vector. In such a form, variables **U** are called _conserved variables_.
+where **F** is known as the _flux_ vector and **S** is the _source_ vector. In such a form, variables **U** are called _conserved variables_. The GRMHD equations when recast into a conservative form appear as,
+
+![equation](https://latex.codecogs.com/svg.image?%5Cpartial_t(%5Csqrt%7B-g%7D%5Crho%20u%5E%7B%5Cmu%7D)%20-%20%5Cpartial_i(%5Csqrt%7B-g%7D%5Crho%20u%5Ei)%20=%200)
+![equation](https://latex.codecogs.com/svg.image?%5Cpartial_t(%5Csqrt%7B-g%7DT%5E%7Bt%7D_%7B~%5Cnu%7D)%20&plus;%20%5Cpartial_i(%5Csqrt%7B-g%7DT%5Ei_%7B~%5Cnu%7D)%20=%20%5Csqrt%7B-g%7DT%5E%7B%5Ckappa%7D_%7B~%5Clambda%7D%5CGamma%5E%7B%5Clambda%7D_%7B~%5Cnu%5Ckappa%7D)
+![equation](https://latex.codecogs.com/svg.image?%5Cpartial_t(%5Csqrt%7B-g%7DB%5Ei)%20&plus;%20%5Cpartial_j%5B%5Csqrt%7B-g%7D(b%5Eju%5Ei-b%5Eiu%5Ej)%5D%20=%200)
