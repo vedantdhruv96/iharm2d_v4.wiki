@@ -28,4 +28,4 @@ By expressing the matrix **A**(**U**) as a gradient of a function **F**(**U**) w
 
 ![equation](https://latex.codecogs.com/svg.image?%5Cpartial_t%5Cboldsymbol%7BU%7D&plus;%5Cboldsymbol%7B%5Cnabla%7D%5Cboldsymbol%7BF%7D(%5Cboldsymbol%7BU%7D)%20=%20%5Cboldsymbol%7BS%7D(%5Cboldsymbol%7BU%7D)),
 
-where **F** is known as the _flux_ vector and **S** is the _source_ vector.
+where **F** is known as the _flux_ vector and **S** is the _source_ vector. In such a form, variables **U** are called _conserved variables_.
