@@ -1,4 +1,4 @@
-# Quasilinear formulation of PDEs and hyperbolicity
+## Quasilinear formulation of PDEs and hyperbolicity
 
 A wide variety of PDEs have the form,
 
