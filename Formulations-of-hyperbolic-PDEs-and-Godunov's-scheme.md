@@ -37,3 +37,7 @@ where **F** is known as the _flux_ vector and **S** is the _source_ vector. In s
 ![equation](https://latex.codecogs.com/svg.image?%5Cpartial_t(%5Csqrt%7B-g%7DB%5Ei)%20&plus;%20%5Cpartial_j%5B%5Csqrt%7B-g%7D(b%5Eju%5Ei-b%5Eiu%5Ej)%5D%20=%200)
 
 This reveals the list of conserved variables in our system of equations which we discuss [here](). 
+
+## Godunov's scheme
+
+Godunov's scheme is a finite volume method for conservative equations where the fluxes are computed at zone faces by solving a local _Riemann problem_ at the zone interface. A 'Riemann problem' consists of a set of hyperbolic PDEs expressed in a conservative form with some initial value data that is piecewise constant and has a single discontinuity at the spatial location that is of interest to us. Let us break down all the new terms introduced in this paragraph and physically/numerically understand what they mean and how they all fit together.
