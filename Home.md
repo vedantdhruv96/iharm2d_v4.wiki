@@ -22,8 +22,6 @@ One can find the control flow in `iharm` [here](https://github.com/vedantdhruv96
 
 NOTE: The flow chart does not explicitly state all function calls and mention all source files that are called due to limited square footage but the hope is that the flow chart gives a birds-eye view of various steps in `iharm` and proves to be helpful to developers who wish to go in and make changes to the code in their local repo. 
 
-## Primitives and conserved variables: Conversion and inversion
-
 ## Riemann solver: Reconstruction and computing fluxes
 
 ## Boundary conditions
