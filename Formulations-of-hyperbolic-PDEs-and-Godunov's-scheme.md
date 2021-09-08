@@ -35,3 +35,5 @@ where **F** is known as the _flux_ vector and **S** is the _source_ vector. In s
 ![equation](https://latex.codecogs.com/svg.image?%5Cpartial_t(%5Csqrt%7B-g%7DT%5E%7Bt%7D_%7B~%5Cnu%7D)%20&plus;%20%5Cpartial_i(%5Csqrt%7B-g%7DT%5Ei_%7B~%5Cnu%7D)%20=%20%5Csqrt%7B-g%7DT%5E%7B%5Ckappa%7D_%7B~%5Clambda%7D%5CGamma%5E%7B%5Clambda%7D_%7B~%5Cnu%5Ckappa%7D)
 
 ![equation](https://latex.codecogs.com/svg.image?%5Cpartial_t(%5Csqrt%7B-g%7DB%5Ei)%20&plus;%20%5Cpartial_j%5B%5Csqrt%7B-g%7D(b%5Eju%5Ei-b%5Eiu%5Ej)%5D%20=%200)
+
+This reveals the list of conserved variables in our system of equations which we discuss [here](). 
