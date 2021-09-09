@@ -30,7 +30,6 @@ The conserved variables are analytic functions of the primitives and can be comp
 
 ![equation](https://latex.codecogs.com/svg.image?b%5Ei%20=%20(B%5Ei&plus;b%5Etu%5Ei)/u%5Et),
 
-
-
+where Equations (1) and (2) are true because the fluid four velocity is measured w.r.t. a normal observer. Equation (3) 
 
 
