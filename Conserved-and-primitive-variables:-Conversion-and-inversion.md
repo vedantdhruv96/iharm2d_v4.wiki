@@ -16,7 +16,7 @@ The primitive variables vector is,
 
 where ![equation](https://latex.codecogs.com/svg.image?%5Ctilde%7Bu%7D%5Ei%20=%20%5Cgamma%20v%5Ei). v<sup>i</sup> was is defined [here](https://github.com/vedantdhruv96/iharm2d_v4/wiki/Spacetime,-geometry-and-the-grid#31-decomposition-of-spacetime). This was done to increase numerical stability.
 
-## Primitives ---> conserved variables
+## Primitives ---> conserved variables (conversion)
 
 The conserved variables are analytic functions of the primitives and can be computed exactly. This is done in two steps,
 
@@ -34,6 +34,6 @@ where Equations (1) and (2) are true because the fluid four velocity is measured
 
 2. The components of the stress-energy tensor are calculated from the primitives and the four vectors. The conserved variables are evaluated from these.
 
-## Conserved variables ---> primitives
+## Conserved variables ---> primitives (inversion)
 
-
+The matter conserved variables are nonlinear functions of the corresponding primitives which have no known analytic inverse expressions. A _<sup>1</sup>D<sub>W</sub>_ scheme is used ([Mignone & McKinney (2007)](https://academic.oup.com/mnras/article/378/3/1118/1055603) and [Noble et al. (2006)](https://iopscience.iop.org/article/10.1086/500349/pdf))
