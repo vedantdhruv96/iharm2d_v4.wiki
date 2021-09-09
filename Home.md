@@ -15,7 +15,7 @@ In principle, the above two statements are sufficient to implement HARM. But if 
 
 This wiki is by no means exhaustive and doesn't aspire to be. The pages on numerical techniques, in particular, are iharm-centric. The interested reader may find the following texts helpful: https://doi.org/10.1016/0021-9991(90)90233-Q, https://doi.org/10.1007/s10714-014-1839-3, https://doi.org/10.1023/A:1026256231021
 
-The documentation here and that found at the [AFD-Illinois/docs](https://github.com/AFD-Illinois/docs/wiki) should give the user a comprehensible view of the HARM algorithm, the coordinate systems available in `iharm` and the output. 
+The documentation here and that at the [AFD-Illinois/docs](https://github.com/AFD-Illinois/docs/wiki) should give the user a comprehensible view of the HARM algorithm, the coordinate systems available in `iharm` and the output. 
 
 ## iharm control flow
 
