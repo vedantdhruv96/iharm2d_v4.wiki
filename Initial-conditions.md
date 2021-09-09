@@ -1,0 +1,5 @@
+## Fishbone-Moncrief torus (matter variables)
+
+The [Fishbone-Moncrief](https://doi.org/10.1086/154565) (FM) torus is the ubiquitous initial condition for modelling compact radio sources such as M87* and SgrA*. It is a solution to the relativistic Euler equations in a stationary, axisymmetric background for an isentropic, axisymmetric, purely azimuthal flow. The solutions are parameterized by a constant angular momentum mass density ![equation](https://latex.codecogs.com/svg.image?l%20=%20u_%7B%5Cphi%7Du%5Et).
+
+`iharm` sets 'l' by considering its value at the radius of maximum pressure (r<sub>max</sub>). The size of the FM torus is completely determined by inner most radius of the torus (r<sub>in</sub>) and r<sub>max</sub>. The angular momentum mass density determines the specific enthalpy of the fluid _h_ (cf. Equation [3.6](https://doi.org/10.1086/154565)). The region outside the torus is initialized to zero enthalpy. The remaining fluid variables are computed from _h_ using the ideal gas EOS and the isentropic condition. 
