@@ -17,3 +17,7 @@ We employ reflecting boundary condition at the polar boundaries. The primitives 
 * For all primitives, `S->P[j]` = `S->P[jrefl]`
 
 In addition, the fluid velocity and magnetic field primitives along X2 (`U2` and `B2`) are reflected in the ghost zones.
+
+## Boundary condition along X3
+
+`iharm3d` applies periodic boundary condition along X3. MPI handles this by creating a communicator with Cartesian topology and enabling periodicity along X3.
