@@ -27,5 +27,3 @@ NOTE: The flow chart does not explicitly state all function calls and mention al
 ## Boundary conditions
 
 ## Divergence cleaning
-
-## Fishbone-Moncrief torus
