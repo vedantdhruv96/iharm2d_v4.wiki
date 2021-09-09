@@ -8,4 +8,10 @@ To maintain a purely azimuthal flow, u<sup>r</sup> = u<sup>θ</sup> = 0. Equatio
 
 ## Adding the M in MHD (magnetic field variables)
 
-There is dichotomy in accretion flows based on the magnetic flux threading the event horizon: SANE (Standard and Normal Evolution) (cf. [this](https://academic.oup.com/mnras/article/436/4/3856/989398)) and MAD (Magnetically Arrested Disks) (cf. [this paper](https://academic.oup.com/pasj/article/55/6/L69/2055460)).
+There is a dichotomy in accretion flows based on the magnetic flux threading the event horizon: SANE (Standard and Normal Evolution) (cf. [this](https://academic.oup.com/mnras/article/436/4/3856/989398)) and MAD (Magnetically Arrested Disks) (cf. [this paper](https://academic.oup.com/pasj/article/55/6/L69/2055460)). Although the state of the disk is determined _a posteriori_, one can initialize the magnetic fields differently to obtain a SANE or MAD state.
+
+The magnetic vector potential is,
+
+![equation](https://latex.codecogs.com/svg.image?A_%7B%5Cphi%7D%20=%20%5Ctextrm%7Bmax%20%7D%5CBig%5B%5Cfrac%7B%5Crho%7D%7B%5Crho_%7Bmax%7D%7D-0.2,%200%5CBig%5D) with all other components set to zero for a SANE disk.
+
+![equation](https://latex.codecogs.com/svg.image?A_%7B%5Cphi%7D%20=%20%5Ctextrm%7Bmax%20%7D%5CBig%5B%5Cfrac%7B%5Crho%7D%7B%5Crho_%7Bmax%7D%7D%5CBig(%5Cfrac%7Br%7D%7Br_0%7Dsin%5Ctheta%5CBig)%5E3e%5E%7B-r/400%7D-0.2,%200%5CBig%5D) with all other components set to zero for a MAD disk.
