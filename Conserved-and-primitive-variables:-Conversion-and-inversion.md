@@ -4,7 +4,7 @@ Conserved variables were discussed in [this section](https://github.com/vedantdh
 
 ![equation](https://latex.codecogs.com/svg.image?%5Cboldsymbol%7BU%7D%5Cequiv%5Csqrt%7B-g%7D(%5Crho%20u%5Et,%20T%5Et_t,%20T%5Et_i,%20B%5Ei)).
 
-In addition to these, fluid codes define an additional vector of variables, _primitives_ (**P**). These variables have the advantage,
+In addition to these, fluid codes define an additional vector of variables, _primitives_ (**P**). These variables have some advantages,
 
 * Facilitate computing the interface states via reconstruction and consequently the fluxes. 
 * Facilitate computing the fluid source terms (since it involves computing the components of the stress-energy tensor)
@@ -13,6 +13,22 @@ In addition to these, fluid codes define an additional vector of variables, _pri
 The primitive variables vector is,
 
 ![equation](https://latex.codecogs.com/svg.image?%5Cboldsymbol%7BP%7D%5Cequiv(%5Crho,%20u,%20%5Ctilde%7Bu%7D%5Ei,%20B%5Ei)).
+
+where ![equation](https://latex.codecogs.com/svg.image?%5Ctilde%7Bu%7D%5Ei%20=%20%5Cgamma%20v%5Ei). v<sup>i</sup> was is defined [here](https://github.com/vedantdhruv96/iharm2d_v4/wiki/Spacetime,-geometry-and-the-grid#31-decomposition-of-spacetime). This was done to increase numerical stability.
+
+## Primitives ---> conserved variables
+
+The conserved variables are analytic functions of the primitives and can be computed exactly. This is done in two steps,
+
+1. The fluid four velocity (u<sup>µ</sup>) and magnetic induction vector (b<sup>µ</sup>) are computed from the primitives.
+
+![equation](https://latex.codecogs.com/svg.image?u%5Et%20=%20%5Cgamma/%5Calpha),
+
+![equation](https://latex.codecogs.com/svg.image?u%5Ei%20=%20%5Ctilde%7Bu%7D%5Ei-%5Cgamma%5Cbeta%5E%7Bi%7D/%5Calpha),
+
+![equation](https://latex.codecogs.com/svg.image?b%5Et%20=%20B%5Eiu_i),
+
+![equation](https://latex.codecogs.com/svg.image?b%5Ei%20=%20(B%5Ei&plus;b%5Etu%5Ei)/u%5Et),
 
 
 
