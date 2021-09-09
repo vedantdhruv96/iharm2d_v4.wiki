@@ -1,0 +1,3 @@
+## Reconstruction
+
+In order to solve the local Riemann problem at the zone faces, one needs the value of the primitives at said zone faces. For a cell-centered scheme this means _reconstructing_ the left and right states from their cell-centered values. In Godunov's original formulation he considered a piecewise constant distribution. However, this would make the scheme first order accurate. To maintain second order accuracy, a higher order reconstruction scheme must be employed such as linear 
