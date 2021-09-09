@@ -16,4 +16,4 @@ The magnetic vector potential is,
 
 ![equation](https://latex.codecogs.com/svg.image?A_%7B%5Cphi%7D%20=%20%5Ctextrm%7Bmax%20%7D%5CBig%5B%5Cfrac%7B%5Crho%7D%7B%5Crho_%7Bmax%7D%7D%5CBig(%5Cfrac%7Br%7D%7Br_0%7Dsin%5Ctheta%5CBig)%5E3e%5E%7B-r/400%7D-0.2,%200%5CBig%5D)
 
-for a SANE and a MAD disk respectively (with all other components set to zero). The magnetic field components are evaluated by taking the curl of _A_ and normalized by (β<sub>act</sub>/`beta`)<sup>1/2</sup> where β<sub>act</sub>=![equation](https://latex.codecogs.com/svg.image?p_%7Bgas,max%7D/p_%7Bmag,max%7D) and `beta` is parameter in `param.dat`.
+for a SANE and a MAD disk respectively (with all other components set to zero). The magnetic field components are evaluated by taking the curl of _A_ and normalized by (β<sub>act</sub>/`beta`)<sup>1/2</sup> where β<sub>act</sub>=![equation](https://latex.codecogs.com/svg.image?p_%7Bgas,max%7D/p_%7Bmag,max%7D) and `beta` is runtime parameter provided in `param.dat`.
