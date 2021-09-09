@@ -8,3 +8,4 @@ To maintain a purely azimuthal flow, u<sup>r</sup> = u<sup>θ</sup> = 0. Equatio
 
 ## Adding the M in MHD (magnetic field variables)
 
+There is dichotomy in accretion flows based on the magnetic flux threading the event horizon: SANE (Standard and Normal Evolution) (cf. [this](https://academic.oup.com/mnras/article/436/4/3856/989398)) and MAD (Magnetically Arrested Disks) (cf. [this paper](https://academic.oup.com/pasj/article/55/6/L69/2055460)).
