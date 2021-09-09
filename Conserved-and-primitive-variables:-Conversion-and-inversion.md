@@ -36,4 +36,5 @@ where Equations (1) and (2) are true because the fluid four velocity is measured
 
 ## Conserved variables ---> primitives (inversion)
 
-The matter conserved variables are nonlinear functions of the corresponding primitives which have no known analytic inverse expressions. A _<sup>1</sup>D<sub>W</sub>_ scheme is used ([Mignone & McKinney (2007)](https://academic.oup.com/mnras/article/378/3/1118/1055603) and [Noble et al. (2006)](https://iopscience.iop.org/article/10.1086/500349/pdf))
+The matter conserved variables are nonlinear functions of the corresponding primitives which have no known analytic inverse expressions. A _<sup>1</sup>D<sub>W</sub>_ scheme ([Mignone & McKinney (2007)](https://academic.oup.com/mnras/article/378/3/1118/1055603) and [Noble et al. (2006)](https://iopscience.iop.org/article/10.1086/500349/pdf)) is used 
+to numerically compute the matter primitives. The magnetic field primitives are equal to the corresponding conserved variables up to a factor of ![equation](https://latex.codecogs.com/svg.image?%5Csqrt%7B-g%7D).
