@@ -11,5 +11,7 @@ The typical boundary condition in the radial direction is _outgoing_. This inclu
 We employ reflecting boundary condition at the polar boundaries. The primitives in the ghost zones are set by reflecting about the boundary between the ghost and physical zones. For eg. let the number of ghost zones at each X2 boundary be `NG` and number of physical zones along X2 be `N2`. This means the total length of the primitive array (`S->P`) along X2 (indexed by `j`) is `2*NG+N2`. Let's consider the X2=0 boundary. The appropriate pseudocode for enforcing polar boundary conditions then would be,
 
 -loop over [0,NG-1]
+
 -index physical zone to be reflected as `jrefl` = `NG+(NG-j)-1`
+
 -For all primitives, `S->P[j]` = `S->P[jrefl]`
