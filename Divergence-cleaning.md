@@ -1,1 +1,11 @@
-divB
+Faraday's law is given by,
+
+![equation](https://latex.codecogs.com/svg.image?%5Cfrac%7B%5Cpartial%5Cboldsymbol%7BB%7D%7D%7B%5Cpartial%20t%7D%20=%20-%5Cboldsymbol%7B%5Cnabla%7D%5Ctimes%5Cboldsymbol%7BE%7D%20=%20-%5Cboldsymbol%7B%5Cnabla%7D%5Ctimes(%5Cboldsymbol%7Bv%7D%5Ctimes%5Cboldsymbol%7BB%7D))
+
+where the last equality is true in ideal MHD. Taking divergence of the equation above we obtain,
+
+![equation](https://latex.codecogs.com/svg.image?%5Cfrac%7B%5Cpartial(%5Cboldsymbol%7B%5Cnabla%7D%5Ccdot%5Cboldsymbol%7BB%7D)%7D%7B%5Cpartial%20t%7D%20=%20-%5Cboldsymbol%7B%5Cnabla%7D%5Ccdot(%5Cboldsymbol%7B%5Cnabla%7D%5Ctimes(%5Cboldsymbol%7Bv%7D%5Ctimes%5Cboldsymbol%7BB%7D))%20=%200)
+
+where the second equality is true because the divergence of the curl of a quantity is zero. This tells us that if we start of with a divergence-free magnetic field, it must continue to remain zero. In practice however, the HLL solver is diffusive and produces a non-zero divB. `iharm` employs the flux-interpolated constrained transport (CT) of [Toth 2000](https://doi.org/10.1006/jcph.2000.6519) to ensure divB reset to zero up to machine precision. Let's continue with this non-relativistic notation to understand the scheme. 
+
+From the second equation above we see that setting divB to 0 is equivalent to setting the RHS, 
