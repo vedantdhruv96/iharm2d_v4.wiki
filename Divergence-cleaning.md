@@ -22,4 +22,4 @@ where F<sup>Xi</sup><sub>i,j</sub>(Bj) denotes the HLL flux of Bj along Xi at zo
 
 ![equation](https://latex.codecogs.com/svg.image?F%5E%7BX2%7D_%7Bi,j%7D(B2)=0)
 
-![equation](https://latex.codecogs.com/svg.image?F%5E%7BX2%7D_%7Bi,j%7D(B1)=-%5Cfrac%7B1%7D%7B2%7D%5CBig%5B%5COmega_%7Bi,j%7D&plus;%5COmega_%7Bi&plus;1,j%7D%5CBig%5D)
+![equation](https://latex.codecogs.com/svg.image?F%5E%7BX1%7D_%7Bi,j%7D(B1)%20=%20-%5Cfrac%7B1%7D%7B2%7D%5CBig%5B%5COmega_%7Bi-1/2,j-1/2%7D&plus;%5COmega_%7Bi&plus;1/2,j-1/2%7D%5CBig%5D)
